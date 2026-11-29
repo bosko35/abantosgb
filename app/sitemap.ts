@@ -7,7 +7,7 @@ const siteUrl = 'https://abantosgb.com'
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date()
 
-  const staticRoutes: MetadataRoute.Sitemap = ['', '/genel', '/iletisim', '/blog', '/kvkk', '/hakkimizda', '/hesaplama'].map((path) => ({
+  const staticRoutes: MetadataRoute.Sitemap = ['', '/genel', '/iletisim', '/blog', '/kvkk', '/hakkimizda', '/hesaplama', '/ar-ge/sds-risk-asistani'].map((path) => ({
     url: `${siteUrl}${path}`,
     lastModified: now,
   }))
