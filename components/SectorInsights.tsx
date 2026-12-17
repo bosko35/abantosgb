@@ -11,7 +11,6 @@ type Card = {
   excerpt: string;
   icon: "hard-hat" | "truck" | "utensils-crossed" | "scale" | "flask" | "laptop";
   ctaLabel: string;
-  a11y: { ariaLabel: string };
   seoTag?: string;
 };
 
@@ -23,7 +22,6 @@ const cards: Card[] = [
     excerpt: "İşe başlama eğitimi, 8 saatlik tekrar eğitimi ve uzaktan eğitim sınırları: işverenler için özet.",
     icon: "scale",
     ctaLabel: "Detaylı Oku",
-    a11y: { ariaLabel: "Yeni İSG Eğitim Yönetmeliği 2026 yazısına git" },
     seoTag: "egitim-yonetmeligi-2026-card",
   },
   {
@@ -33,7 +31,6 @@ const cards: Card[] = [
     excerpt: "Küçük bir OSGB İSG süreçlerini yazılımla nasıl yönetir? Taşıdıklarımız, bilerek taşımadıklarımız, 2026 şartları.",
     icon: "laptop",
     ctaLabel: "Detaylı Oku",
-    a11y: { ariaLabel: "İSG'de yazılım yazısına git" },
     seoTag: "isgde-yazilim-card",
   },
   {
@@ -43,7 +40,6 @@ const cards: Card[] = [
     excerpt: "Envanter, Türkçe SDS, ayrıştırma, dökülme kiti ve eğitim: 8 adım, 10 maddelik kontrol listesi.",
     icon: "flask",
     ctaLabel: "Detaylı Oku",
-    a11y: { ariaLabel: "Kimyasal depolarda iş güvenliği yazısına git" },
     seoTag: "kimyasal-depo-card",
   },
   {
@@ -53,7 +49,6 @@ const cards: Card[] = [
     excerpt: "Yüksekte çalışma, iskele güvenliği, KKD ve düşme önleyici sistemler.",
     icon: "hard-hat",
     ctaLabel: "Detaylı Oku",
-    a11y: { ariaLabel: "İnşaatta İSG yazısına git" },
     seoTag: "insaat-isg-card",
   },
   {
@@ -63,7 +58,6 @@ const cards: Card[] = [
     excerpt: "Depo düzeni, forklift operasyonları, elle taşıma ve ergonomi.",
     icon: "truck",
     ctaLabel: "Detaylı Oku",
-    a11y: { ariaLabel: "Lojistikte İSG yazısına git" },
     seoTag: "lojistik-isg-card",
   },
   {
@@ -73,7 +67,6 @@ const cards: Card[] = [
     excerpt: "Hijyen standartları, kimyasal temizlik maddeleri ve çalışan sağlığı.",
     icon: "utensils-crossed",
     ctaLabel: "Detaylı Oku",
-    a11y: { ariaLabel: "Gıda Sektöründe İSG yazısına git" },
     seoTag: "gida-isg-card",
   },
 ];
@@ -133,7 +126,6 @@ export default function SectorInsights() {
             <Link
               href={hrefMap[c.slug] as Route}
               key={c.id}
-              aria-label={c.a11y.ariaLabel}
               className="group block rounded-2xl bg-white ring-1 ring-black/5 shadow-md hover:shadow-lg transition-all duration-200 p-6 hover:scale-[1.01]"
             >
               <div className="flex items-start gap-3">
@@ -156,7 +148,7 @@ export default function SectorInsights() {
         <div className="mt-10 flex justify-center">
           <p className="text-sm text-slate-600">
             Daha fazlası için blogumuza göz atın.
-            <Link href="/blog" className="ml-3 inline-flex items-center rounded-md bg-emerald-600 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-700 focus:outline-none focus:ring-2 focus:ring-emerald-400">
+            <Link href="/blog" className="ml-3 inline-flex items-center rounded-md bg-emerald-700 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-800 focus:outline-none focus:ring-2 focus:ring-emerald-400">
               Blogu Gör
             </Link>
           </p>

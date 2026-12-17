@@ -15,7 +15,6 @@ export default function Hero() {
             <SafetyIntro
               variant="inline"
               className="[&>div]:py-6 md:[&>div]:py-12"
-              optimize={false} // use original PNG to avoid re-encode artifacts
               sizePx={160}
             />
           </div>

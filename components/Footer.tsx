@@ -15,7 +15,7 @@ export default function Footer() {
         <div className="grid items-start gap-10 md:grid-cols-4">
           {/* Brand */}
           <div className="col-span-1">
-            <h4 className="text-xl font-semibold tracking-tight">Abant OSGB</h4>
+            <h2 className="text-xl font-semibold tracking-tight">Abant OSGB</h2>
             <p className="mt-3 text-sm text-white/80 leading-relaxed">
               Güven, şeffaflık ve uzmanlıkla iş sağlığı ve güvenliği çözümleri.
             </p>
@@ -35,7 +35,7 @@ export default function Footer() {
 
           {/* Services */}
           <div>
-            <h4 className="text-lg font-semibold">Hizmetler</h4>
+            <h2 className="text-lg font-semibold">Hizmetler</h2>
             <ul className="mt-4 space-y-2 text-white/80">
               <li><a href="/hizmetler/risk-analizi-bolu" className="hover:text-white transition-colors">Risk Analizi</a></li>
               <li><a href="/hizmetler/is-guvenligi-bolu" className="hover:text-white transition-colors">İş Güvenliği Uygulamaları</a></li>
@@ -44,7 +44,7 @@ export default function Footer() {
               <li><a href="/hizmetler/cozum-ortagi-hizmetleri" className="hover:text-white transition-colors">Çözüm Ortağı Hizmetleri</a></li>
               <li><a href="/hizmetler/deri-ve-kimya-sektorunde-isg" className="hover:text-white transition-colors">Deri ve Kimya Sektörü</a></li>
             </ul>
-            <h4 className="mt-6 text-lg font-semibold">Hizmet Bölgeleri</h4>
+            <h2 className="mt-6 text-lg font-semibold">Hizmet Bölgeleri</h2>
             <ul className="mt-4 space-y-2 text-white/80">
               <li><a href="/hizmetler/bolu-abant-osgb" className="hover:text-white transition-colors">Bolu Abant OSGB: Merkez ve İlçeler</a></li>
               <li><a href="/hizmetler/abant-osgb-gerede" className="hover:text-white transition-colors">Abant OSGB Gerede</a></li>
@@ -57,7 +57,7 @@ export default function Footer() {
 
           {/* Contact */}
           <div>
-            <h4 className="text-lg font-semibold">İletişim</h4>
+            <h2 className="text-lg font-semibold">İletişim</h2>
             <ul className="mt-4 space-y-2 text-white/80">
               <li className="flex items-center gap-2">
                 <MapPin className="h-4 w-4" /> Aktaş Mah. Taşhancılar Cd. No:31 B/22 Merkez/Bolu
@@ -77,7 +77,7 @@ export default function Footer() {
           </div>
           {/* Quick Links */}
           <div>
-            <h4 className="text-lg font-semibold">Hızlı Linkler</h4>
+            <h2 className="text-lg font-semibold">Hızlı Linkler</h2>
             <ul className="mt-4 space-y-2 text-white/80">
               <li><a href="/" className="hover:text-white transition-colors">Anasayfa</a></li>
               <li><a href="/hakkimizda" className="hover:text-white transition-colors">Hakkımızda</a></li>

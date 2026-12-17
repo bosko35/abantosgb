@@ -57,22 +57,22 @@ export default function Contact({ standalone = false }: { standalone?: boolean }
               <input type="hidden" name="_captcha" value="false" />
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
-                  <label className="mb-1 block text-sm font-medium text-brand-navy">Ad Soyad <span className="text-brand-gold">*</span></label>
-                  <input name="name" required autoComplete="name" className="w-full rounded-md border border-brand-navy/20 bg-white/80 px-3 py-2 outline-none focus:border-brand-navy" />
+                  <label htmlFor="contact-name" className="mb-1 block text-sm font-medium text-brand-navy">Ad Soyad <span className="text-amber-800">*</span></label>
+                  <input id="contact-name" name="name" required autoComplete="name" className="w-full rounded-md border border-brand-navy/20 bg-white/80 px-3 py-2 outline-none focus:border-brand-navy" />
                 </div>
                 <div>
-                  <label className="mb-1 block text-sm font-medium text-brand-navy">Telefon <span className="text-brand-gold">*</span></label>
-                  <input type="tel" name="phone" required autoComplete="tel" placeholder="05xx xxx xx xx" className="w-full rounded-md border border-brand-navy/20 bg-white/80 px-3 py-2 outline-none focus:border-brand-navy" />
+                  <label htmlFor="contact-phone" className="mb-1 block text-sm font-medium text-brand-navy">Telefon <span className="text-amber-800">*</span></label>
+                  <input type="tel" id="contact-phone" name="phone" required autoComplete="tel" placeholder="05xx xxx xx xx" className="w-full rounded-md border border-brand-navy/20 bg-white/80 px-3 py-2 outline-none focus:border-brand-navy" />
                 </div>
               </div>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
-                  <label className="mb-1 block text-sm font-medium text-brand-navy">Firma adı <span className="text-xs font-normal text-brand-text/50">(isteğe bağlı)</span></label>
-                  <input name="company" autoComplete="organization" className="w-full rounded-md border border-brand-navy/20 bg-white/80 px-3 py-2 outline-none focus:border-brand-navy" />
+                  <label htmlFor="contact-company" className="mb-1 block text-sm font-medium text-brand-navy">Firma adı <span className="text-xs font-normal text-brand-text/80">(isteğe bağlı)</span></label>
+                  <input id="contact-company" name="company" autoComplete="organization" className="w-full rounded-md border border-brand-navy/20 bg-white/80 px-3 py-2 outline-none focus:border-brand-navy" />
                 </div>
                 <div>
-                  <label className="mb-1 block text-sm font-medium text-brand-navy">Çalışan sayısı <span className="text-xs font-normal text-brand-text/50">(isteğe bağlı)</span></label>
-                  <select name="employees" defaultValue="" className="w-full rounded-md border border-brand-navy/20 bg-white/80 px-3 py-2 outline-none focus:border-brand-navy">
+                  <label htmlFor="contact-employees" className="mb-1 block text-sm font-medium text-brand-navy">Çalışan sayısı <span className="text-xs font-normal text-brand-text/80">(isteğe bağlı)</span></label>
+                  <select id="contact-employees" name="employees" defaultValue="" className="w-full rounded-md border border-brand-navy/20 bg-white/80 px-3 py-2 outline-none focus:border-brand-navy">
                     <option value="" disabled>Seçiniz</option>
                     <option>1-9</option>
                     <option>10-49</option>
@@ -82,14 +82,14 @@ export default function Contact({ standalone = false }: { standalone?: boolean }
                 </div>
               </div>
               <div>
-                <label className="mb-1 block text-sm font-medium text-brand-navy">Kısa mesaj <span className="text-xs font-normal text-brand-text/50">(isteğe bağlı)</span></label>
-                <textarea name="message" rows={3} placeholder="Faaliyet alanınız ve ihtiyacınız (risk analizi, uzman/hekim, eğitim vb.)" className="w-full rounded-md border border-brand-navy/20 bg-white/80 px-3 py-2 outline-none focus:border-brand-navy" />
+                <label htmlFor="contact-message" className="mb-1 block text-sm font-medium text-brand-navy">Kısa mesaj <span className="text-xs font-normal text-brand-text/80">(isteğe bağlı)</span></label>
+                <textarea id="contact-message" name="message" rows={3} placeholder="Faaliyet alanınız ve ihtiyacınız (risk analizi, uzman/hekim, eğitim vb.)" className="w-full rounded-md border border-brand-navy/20 bg-white/80 px-3 py-2 outline-none focus:border-brand-navy" />
               </div>
               <details className="text-sm">
                 <summary className="cursor-pointer text-brand-navy/80 hover:text-brand-navy">E-posta ile de dönüş istiyorum</summary>
                 <div className="mt-2">
-                  <label className="mb-1 block text-sm font-medium text-brand-navy">E-posta</label>
-                  <input type="email" name="email" autoComplete="email" className="w-full rounded-md border border-brand-navy/20 bg-white/80 px-3 py-2 outline-none focus:border-brand-navy" />
+                  <label htmlFor="contact-email" className="mb-1 block text-sm font-medium text-brand-navy">E-posta</label>
+                  <input type="email" id="contact-email" name="email" autoComplete="email" className="w-full rounded-md border border-brand-navy/20 bg-white/80 px-3 py-2 outline-none focus:border-brand-navy" />
                 </div>
               </details>
               <label className="flex items-start gap-2 text-xs text-brand-text/70">

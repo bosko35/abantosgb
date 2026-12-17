@@ -64,6 +64,7 @@ export default function HeroRightSlider({
           return (
             <div
               key={i}
+              aria-hidden={!isActive}
               className={`absolute inset-0 transition-opacity duration-700 ease-in-out ${
                 isActive ? "opacity-100" : "opacity-0"
               }`}
@@ -71,7 +72,7 @@ export default function HeroRightSlider({
               {/* Background image */}
               <Image
                 src={slide.img}
-                alt={slide.title}
+                alt=""
                 fill
                 priority={i === 0}
                 sizes="(max-width: 768px) 100vw, 50vw"
@@ -82,8 +83,8 @@ export default function HeroRightSlider({
               <div className="absolute inset-0 bg-gradient-to-t from-[#0b2545]/90 via-[#0b2545]/60 to-transparent" />
 
               {/* Bottom content */}
-              <div className="absolute inset-x-0 bottom-0 p-4 md:p-6 text-white">
-                <h3 className="text-lg md:text-xl font-semibold drop-shadow-sm">{slide.title}</h3>
+              <div className="absolute inset-x-0 bottom-0 p-4 pb-12 md:p-6 md:pb-14 text-white">
+                <h2 className="text-lg md:text-xl font-semibold drop-shadow-sm">{slide.title}</h2>
                 <p className="text-sm md:text-base text-white/90 mt-1">{slide.kpi}</p>
               </div>
             </div>
@@ -91,20 +92,19 @@ export default function HeroRightSlider({
         })}
 
         {/* Dots - bottom right */}
-        <div className="absolute bottom-3 right-3 flex items-center gap-2">
-          {SLIDES.map((_, i) => {
+        <div className="absolute bottom-1 right-2 flex items-center">
+          {SLIDES.map((slide, i) => {
             const active = i === index;
             return (
               <button
                 key={i}
-                aria-label={`Slide ${i + 1}`}
+                aria-label={`${slide.title} görselini göster`}
+                aria-pressed={active}
                 onClick={() => goTo(i)}
-                className={`h-2.5 w-2.5 rounded-full border transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-white/60 ${
-                  active
-                    ? "bg-white border-white scale-100"
-                    : "bg-white/30 border-white/50 hover:bg-white/60 hover:scale-110"
-                }`}
-              />
+                className="group grid h-11 w-11 place-items-center rounded-full focus-visible:ring-2 focus-visible:ring-white"
+              >
+                <span className={`h-2.5 w-2.5 rounded-full border border-white transition-colors ${active ? "bg-white" : "bg-white/30 group-hover:bg-white/60"}`} />
+              </button>
             );
           })}
         </div>

@@ -56,7 +56,8 @@ const SafetyIntro: React.FC<SafetyIntroProps> = ({
                 alt={altText}
                 width={sizePx}
                 height={sizePx}
-                quality={100}
+                quality={85}
+                sizes={`(max-width: 767px) 96px, ${sizePx}px`}
                 unoptimized={!optimize}
                 className="object-contain select-none drop-shadow-[0_6px_18px_rgba(0,0,0,0.15)]"
                 priority
