@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import type { Route } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import Navbar from "@/components/Navbar";
@@ -129,7 +130,7 @@ export default function Page({ params }: Props) {
                   href="/"
                   className="text-brand-navy transition-colors hover:text-brand-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-gold"
                 >
-                  www.abantosgb.com
+                  abantosgb.com
                 </Link>
               </li>
               <li aria-hidden>
@@ -293,8 +294,15 @@ export default function Page({ params }: Props) {
                 </>
               )}
 
-              {false && ((post.internalLinks?.length ?? 0) > 0) && (
-                <section />
+              {post.internalLinks && post.internalLinks.length > 0 && (
+                <section className="mt-8 rounded-xl bg-slate-50 p-5">
+                  <h2 className="text-xl font-semibold">İlgili sayfalar</h2>
+                  <ul className="mt-3 space-y-2">
+                    {post.internalLinks.map(({ href, label }) => (
+                      <li key={href}><Link className="text-emerald-800 underline" href={href as Route}>{label}</Link></li>
+                    ))}
+                  </ul>
+                </section>
               )}
 
               {/* FAQ (skip if provided within blocks) */}

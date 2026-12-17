@@ -68,7 +68,7 @@ export default function HakkimizdaPage() {
           <nav aria-label="Sayfa konumu" className="mb-6">
             <ol className="flex flex-wrap items-center gap-2 text-sm font-medium text-brand-text/70">
               <li>
-                <Link href="/" className="text-brand-navy transition-colors hover:text-brand-gold">www.abantosgb.com</Link>
+                <Link href="/" className="text-brand-navy transition-colors hover:text-brand-gold">abantosgb.com</Link>
               </li>
               <li aria-hidden><ChevronRight className="h-4 w-4 text-brand-text/50" /></li>
               <li className="font-semibold text-brand-navy">Hakkımızda</li>
@@ -143,6 +143,10 @@ export default function HakkimizdaPage() {
             </div>
           </section>
         </div>
+        <p className="mx-auto max-w-4xl px-4 py-8 text-center text-brand-navy">
+          Kimyasal risk değerlendirmesi için geliştirdiğimiz{" "}
+          <Link className="font-semibold underline underline-offset-4" href="/ar-ge/sds-risk-asistani">SDS Risk Asistanı Ar-Ge projesini inceleyin</Link>.
+        </p>
       </main>
       <Footer />
     </>

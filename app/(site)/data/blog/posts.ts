@@ -632,6 +632,10 @@ const raw = {
     },
     {
       "slug": "kimyasal-depolarda-is-guvenligi",
+      internalLinks: [
+        { label: "SDS Risk Asistanı Ar-Ge projesi", href: "/ar-ge/sds-risk-asistani" },
+        { label: "İşyeri risk değerlendirmesi", href: "/hizmetler/risk-analizi-bolu" },
+      ],
       "locale": "tr",
       "category": "Kimyasal Güvenlik",
       "author": {
@@ -861,8 +865,8 @@ const raw = {
         { type: "cta-inline", text: "İnşaat sahası için kapsamlı risk analizi ve eğitim planı çıkarmamızı ister misiniz?", button: { label: "Teklif Al", href: "/teklif" } },
       ],
       internalLinks: [
-        { label: "Risk Analizi Hizmeti", href: "/hizmetler/risk-analizi" },
-        { label: "Eğitim Programları", href: "/hizmetler/egitimler" },
+        { label: "Risk Analizi Hizmeti", href: "/hizmetler/risk-analizi-bolu" },
+        { label: "Eğitim Programları", href: "/hizmetler/isg-egitimleri-bolu" },
       ],
       faq: [
         { q: "Kişisel düşüş durdurma ne zaman zorunlu?", a: "Toplu korumanın mümkün olmadığı yüksekte çalışmalarda kullanılmalıdır." },
@@ -939,9 +943,9 @@ const raw = {
         { type: "cta-inline", text: "Depo operasyonlarınız için risk analizi + trafik planı + 5S kurulumunu birlikte yapalım.", button: { label: "Teklif Al", href: "/teklif" } },
       ],
       internalLinks: [
-        { label: "Periyodik Kontroller", href: "/hizmetler/periyodik-kontroller" },
-        { label: "Ergonomi Eğitimi", href: "/hizmetler/egitimler#ergonomi" },
-        { label: "Risk Analizi Hizmeti", href: "/hizmetler/risk-analizi" },
+        { label: "Periyodik Kontroller", href: "/hizmetler/cozum-ortagi-hizmetleri" },
+        { label: "İSG eğitimleri", href: "/hizmetler/isg-egitimleri-bolu" },
+        { label: "Risk Analizi Hizmeti", href: "/hizmetler/risk-analizi-bolu" },
       ],
       faq: [
         { q: "Raf sistemleri için periyodik kontrol şart mı?", a: "Üretici talimatlarına ve kullanım yoğunluğuna göre periyodik kontroller yapılmalı; hasarlı elemanlar derhal servis dışı bırakılmalıdır." },
@@ -1010,9 +1014,9 @@ const raw = {
         { type: "cta-inline", text: "Gıda tesisiniz için hijyen ve İSG odaklı kapsamlı risk analizi ve eğitim planı çıkarmamızı ister misiniz?", button: { label: "Teklif Al", href: "/teklif" } },
       ],
       internalLinks: [
-        { label: "Kimyasal Risk Değerlendirmesi", href: "/hizmetler/kimyasal-risk" },
-        { label: "Eğitim Planı", href: "/hizmetler/egitimler" },
-        { label: "Risk Analizi Hizmeti", href: "/hizmetler/risk-analizi" },
+        { label: "İşyeri hekimliği", href: "/hizmetler/isyeri-hekimligi-bolu" },
+        { label: "Eğitim Planı", href: "/hizmetler/isg-egitimleri-bolu" },
+        { label: "Risk Analizi Hizmeti", href: "/hizmetler/risk-analizi-bolu" },
       ],
       faq: [
         { q: "Temizlik kimyasallarının depolanmasında en önemli kural nedir?", a: "Gıda ürünlerinden ayrı, etiketli ve havalandırmalı bir alanda saklanmalıdır." },

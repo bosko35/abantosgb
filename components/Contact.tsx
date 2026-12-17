@@ -1,11 +1,11 @@
 import SectionHeader from './SectionHeader'
 
-export default function Contact() {
+export default function Contact({ standalone = false }: { standalone?: boolean }) {
   return (
     <section id="iletisim" className="relative py-16 md:py-24 scroll-mt-28 md:scroll-mt-32">
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(27,58,87,0.06),transparent_40%)]" aria-hidden />
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <SectionHeader title="İletişim" subtitle="Size hızlıca ulaşalım" />
+        <SectionHeader as={standalone ? "h1" : "h2"} title={standalone ? "Abant OSGB Bolu iletişim ve yol tarifi" : "İletişim"} subtitle="Size hızlıca ulaşalım" />
         <div className="grid gap-6 md:grid-cols-2">
           {/* Map + photo */}
           <div className="overflow-hidden rounded-2xl border border-brand-navy/10 bg-white shadow-soft">

@@ -40,7 +40,7 @@ export default function HesaplamaPage() {
           <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
           <nav aria-label="Sayfa konumu" className="mb-6">
             <ol className="flex flex-wrap items-center gap-2 text-sm font-medium text-brand-text/70">
-              <li><Link href="/" className="text-brand-navy hover:text-brand-gold">www.abantosgb.com</Link></li>
+              <li><Link href="/" className="text-brand-navy hover:text-brand-gold">abantosgb.com</Link></li>
               <li aria-hidden><ChevronRight className="h-4 w-4 text-brand-text/50" /></li>
               <li className="font-semibold text-brand-navy">Süre Hesaplama</li>
             </ol>

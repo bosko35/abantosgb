@@ -54,7 +54,7 @@ const organizationJsonLd = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'Bolu Abant OSGB | İş Güvenliği Uzmanı ve İşyeri Hekimi',
+    default: 'Bolu OSGB | İş Güvenliği Uzmanı ve İşyeri Hekimi – Abant OSGB',
     template: '%s | Abant OSGB',
   },
   description:

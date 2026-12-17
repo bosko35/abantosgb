@@ -24,7 +24,7 @@ export default function IletisimPage() {
       {/* Offset for fixed navbar */}
       <div className="pt-28 md:pt-36">
         {/* Reuse the existing contact section as a full page */}
-        <Contact />
+        <Contact standalone />
       </div>
       <Footer />
     </>

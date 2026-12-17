@@ -2,7 +2,7 @@ import type { ServicePageData } from "./index";
 
 const data: ServicePageData = {
   slug: "risk-analizi-bolu",
-  title: "Abant OSGB Bolu İş Sağlığı ve Güvenliği Risk Analizi Hizmeti",
+  title: "Bolu’da işyeri risk değerlendirmesi",
   hero: {
     subtitle: "Abant OSGB",
     tagline:
@@ -72,8 +72,11 @@ const data: ServicePageData = {
     primary: { label: "Teklif Al", href: "/iletisim" },
     secondary: { label: "Telefon", href: "tel:05323373814" },
   },
+  related: [
+    { title: "Ar-Ge projemiz – SDS Risk Asistanı", href: "/ar-ge/sds-risk-asistani" },
+  ],
   seo: {
-    title: "Abant OSGB Bolu İş Sağlığı ve Güvenliği Risk Analizi",
+    title: "Bolu Risk Değerlendirmesi ve Risk Analizi",
     description:
       "Abant OSGB, Bolu'da iş sağlığı ve güvenliği risk analizi, eylem planı ve denetim hazırlığı sunar. Saha keşfi, fotoğraflı bulgular ve önceliklendirme için iletişime geçin.",
     keywords: [

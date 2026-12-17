@@ -1,8 +1,9 @@
+import { acil } from "./saha-hizmetleri";
 import type { ServicePageData } from "./index";
 
 const data: ServicePageData = {
   slug: "is-guvenligi-bolu",
-  title: "Abant OSGB Bolu İş Sağlığı ve Güvenliği Uygulamaları",
+  title: "Bolu’da iş güvenliği uzmanı hizmeti",
   hero: {
     subtitle: "Abant OSGB",
     tagline:
@@ -66,8 +67,11 @@ const data: ServicePageData = {
     primary: { label: "Teklif Al", href: "/iletisim" },
     secondary: { label: "Telefon", href: "tel:05323373814" },
   },
+  related: [
+    { title: acil.title, href: `/hizmetler/${acil.slug}` },
+  ],
   seo: {
-    title: "Abant OSGB Bolu İş Sağlığı ve Güvenliği Uygulamaları",
+    title: "Bolu İş Güvenliği Uzmanı Hizmeti",
     description:
       "Abant OSGB, Bolu'da iş sağlığı ve güvenliği uygulamalarında acil durum planı, KKD yönetimi, periyodik denetimler ve mevzuat uyumu sağlar. Ücretsiz keşif için bize ulaşın.",
     keywords: ["Bolu iş güvenliği", "OSGB Bolu", "İSG hizmeti", "mevzuat uyumu"],

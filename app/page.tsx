@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import Navbar from '@/components/Navbar'
 import Hero from '@/components/Hero'
 import ServicesShowcase from '@/components/ServicesShowcase'
@@ -27,6 +28,10 @@ export default function Page() {
           </div>
         </section>
         <MissionVision />
+        <p className="mx-auto max-w-4xl px-4 py-8 text-center text-brand-navy">
+          Kimyasal risk değerlendirmesi için geliştirdiğimiz{" "}
+          <Link className="font-semibold underline underline-offset-4" href="/ar-ge/sds-risk-asistani">SDS Risk Asistanı Ar-Ge projesini inceleyin</Link>.
+        </p>
         <SectorInsights />
         <Contact />
       </main>

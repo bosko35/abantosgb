@@ -28,7 +28,7 @@ const breadcrumbJsonLd = {
 } as const
 
 export const metadata: Metadata = {
-  title: 'Abant OSGB Bolu İş Sağlığı ve Güvenliği | Bağlantılarımız',
+  title: 'Resmî Bağlantılar ve İletişim',
   description: "Abant OSGB'nin Bolu iş sağlığı ve güvenliği iletişim bilgileri, resmi kanalları ve harita bağlantıları tek sayfada.",
   alternates: {
     canonical: pageUrl,
@@ -86,7 +86,7 @@ export default function GenelPage() {
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,rgba(217,164,65,0.08),transparent_55%)]" aria-hidden />
           <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <SectionHeader
-              title="Abant OSGB Bolu İş Sağlığı ve Güvenliği Bağlantıları"
+              as="h1" title="Abant OSGB resmî bağlantıları"
               subtitle="Resmi iletişim noktalarımıza, sosyal medya hesaplarımıza ve talep formlarımıza tek merkezden ulaşın."
               className="mb-6 md:mb-10"
             />
@@ -101,7 +101,7 @@ export default function GenelPage() {
                     href="/"
                     className="text-brand-navy transition-colors hover:text-brand-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-gold"
                   >
-                    www.abantosgb.com
+                    abantosgb.com
                   </Link>
                 </li>
                 <li aria-hidden>

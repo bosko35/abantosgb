@@ -2,7 +2,7 @@ import type { ServicePageData } from "./index";
 
 const data: ServicePageData = {
   slug: "bolu-abant-osgb",
-  title: "Bolu Abant OSGB: Merkez ve İlçelerde İş Sağlığı ve Güvenliği",
+  title: "Bolu’da hizmet verdiğimiz ilçeler",
   hero: {
     subtitle: "Abant OSGB · Yetki Belgesi OSGB-5019",
     tagline:
@@ -99,7 +99,7 @@ const data: ServicePageData = {
     secondary: { label: "0532 337 38 14", href: "tel:05323373814" },
   },
   seo: {
-    title: "Bolu Abant OSGB: İş Güvenliği Uzmanı ve İşyeri Hekimi (Merkez ve İlçeler)",
+    title: "Bolu Merkez ve İlçelerinde OSGB Hizmetleri",
     description:
       "Abant OSGB, Bolu'da Bakanlık yetkili (OSGB-5019) ortak sağlık ve güvenlik birimidir. Bolu Merkez, Gerede, Mudurnu, Mengen ve diğer ilçelerde iş güvenliği uzmanı, işyeri hekimi ve DSP hizmeti.",
     keywords: ["Bolu Abant OSGB", "Bolu'da OSGB", "Bolu iş güvenliği uzmanı", "Bolu işyeri hekimi", "Gerede'de OSGB", "Mudurnu'da OSGB", "Mengen'de OSGB", "Abant OSGB"],

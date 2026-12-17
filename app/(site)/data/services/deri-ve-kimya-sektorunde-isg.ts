@@ -80,6 +80,7 @@ const data: ServicePageData = {
     },
   ],
   related: [
+    { title: "Ar-Ge projemiz – SDS Risk Asistanı", href: "/ar-ge/sds-risk-asistani" },
     { title: "Abant OSGB Gerede: Deri İhtisas OSB", href: "/hizmetler/abant-osgb-gerede" },
     { title: "Bolu Risk Analizi", href: "/hizmetler/risk-analizi-bolu" },
     { title: "Bolu İşyeri Hekimliği", href: "/hizmetler/isyeri-hekimligi-bolu" },

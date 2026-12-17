@@ -2,7 +2,7 @@ import type { ServicePageData } from "./index";
 
 const data: ServicePageData = {
   slug: "abant-osgb-gerede",
-  title: "Abant OSGB Gerede: Deri İhtisas OSB ve Gerede'de İSG Hizmeti",
+  title: "Gerede’de iş güvenliği uzmanı ve işyeri hekimi",
   hero: {
     subtitle: "Abant OSGB · Gerede",
     tagline:
@@ -78,6 +78,7 @@ const data: ServicePageData = {
     },
   ],
   related: [
+    { title: "Ar-Ge projemiz – SDS Risk Asistanı", href: "/ar-ge/sds-risk-asistani" },
     { title: "Bolu'daki OSGB hizmetlerimiz (ana sayfa)", href: "/" },
     { title: "Bolu Abant OSGB: Merkez ve İlçeler", href: "/hizmetler/bolu-abant-osgb" },
     { title: "Deri ve Kimya Sektöründe İSG", href: "/hizmetler/deri-ve-kimya-sektorunde-isg" },
@@ -91,7 +92,7 @@ const data: ServicePageData = {
     secondary: { label: "0532 337 38 14", href: "tel:05323373814" },
   },
   seo: {
-    title: "Abant OSGB Gerede: Deri İhtisas OSB İş Güvenliği ve İşyeri Hekimi",
+    title: "Gerede OSGB Hizmetleri ve Deri İhtisas OSB",
     description:
       "Abant OSGB, Gerede ve Gerede Deri İhtisas OSB'deki tabakhane ve işletmelere iş güvenliği uzmanı, işyeri hekimi, risk değerlendirmesi ve İSG eğitimi hizmeti verir.",
     keywords: ["Abant OSGB Gerede", "Gerede'de OSGB", "Gerede iş güvenliği", "Gerede işyeri hekimi", "Gerede Deri OSB", "tabakhane iş güvenliği", "Abant OSGB"],

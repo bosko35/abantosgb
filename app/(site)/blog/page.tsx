@@ -59,7 +59,7 @@ export default function BlogIndex() {
                   href="/"
                   className="text-brand-navy transition-colors hover:text-brand-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-gold"
                 >
-                  www.abantosgb.com
+                  abantosgb.com
                 </Link>
               </li>
               <li aria-hidden>

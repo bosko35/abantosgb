@@ -21,6 +21,7 @@ export type ServicePageData = {
   seo?: { title: string; description: string; keywords?: string[] };
 };
 
+import { mobil, kontrol, ortam, acil } from "./saha-hizmetleri";
 import riskAnaliziBolu from "./risk-analizi-bolu";
 import isGuvenligiBolu from "./is-guvenligi-bolu";
 import isgEgitimleriBolu from "./isg-egitimleri-bolu";
@@ -47,6 +48,11 @@ export const servicesBySlug: Record<string, ServicePageData> = {
   [goynukOsgb.slug]: goynukOsgb,
   [yenicagaOsgb.slug]: yenicagaOsgb,
   [deriKimya.slug]: deriKimya,
+  [mobil.slug]: mobil,
+  [kontrol.slug]: kontrol,
+  [ortam.slug]: ortam,
+  [acil.slug]: acil,
+
 };
 
 export const allServices: ServicePageData[] = Object.values(servicesBySlug);

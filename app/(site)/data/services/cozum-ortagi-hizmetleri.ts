@@ -1,3 +1,4 @@
+import { mobil, kontrol, ortam } from "./saha-hizmetleri";
 import type { ServicePageData } from "./index";
 
 const data: ServicePageData = {
@@ -75,6 +76,9 @@ const data: ServicePageData = {
     },
   ],
   related: [
+    { title: mobil.title, href: `/hizmetler/${mobil.slug}` },
+    { title: kontrol.title, href: `/hizmetler/${kontrol.slug}` },
+    { title: ortam.title, href: `/hizmetler/${ortam.slug}` },
     { title: "İşyeri Hekimliği ve Sağlık Gözetimi", href: "/hizmetler/isyeri-hekimligi-bolu" },
     { title: "Risk Analizi", href: "/hizmetler/risk-analizi-bolu" },
     { title: "İş Güvenliği Uygulamaları", href: "/hizmetler/is-guvenligi-bolu" },
