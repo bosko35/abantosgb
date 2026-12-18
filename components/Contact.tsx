@@ -15,7 +15,7 @@ export default function Contact({ standalone = false }: { standalone?: boolean }
                 <p className="mt-1 text-base text-brand-navy">Aktaş Mah. Taşhancılar Cd. No:31 B/22 Merkez/Bolu</p>
                 <p className="mt-0.5 text-xs">Randevu ile ziyaret edebilirsiniz.</p>
                 <a
-                  href="https://maps.google.com/?cid=7477624985782710532"
+                  href="https://www.google.com/maps/dir/?api=1&destination=Abant%20OSGB%2C%20Bolu&destination_place_id=ChIJEUzpNas_nUARBPEpcU7cxWc"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-2 inline-flex items-center gap-1 text-sm font-medium text-brand-navy underline-offset-2 hover:underline"

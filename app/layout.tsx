@@ -30,7 +30,7 @@ const organizationJsonLd = {
   },
   sameAs: [
     'https://www.instagram.com/abantosgb',
-    'https://maps.google.com/?cid=7477624985782710532',
+    'https://www.google.com/maps/search/?api=1&query=Abant%20OSGB%2C%20Bolu&query_place_id=ChIJEUzpNas_nUARBPEpcU7cxWc',
   ],
   areaServed: [
     { '@type': 'AdministrativeArea', name: 'Bolu' },
@@ -48,7 +48,7 @@ const organizationJsonLd = {
     recognizedBy: { '@type': 'GovernmentOrganization', name: 'T.C. Çalışma ve Sosyal Güvenlik Bakanlığı' },
     dateCreated: '2025-10-31',
   },
-  hasMap: 'https://maps.google.com/?cid=7477624985782710532',
+  hasMap: 'https://www.google.com/maps/search/?api=1&query=Abant%20OSGB%2C%20Bolu&query_place_id=ChIJEUzpNas_nUARBPEpcU7cxWc',
 } as const
 
 export const metadata: Metadata = {

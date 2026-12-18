@@ -70,7 +70,7 @@ const resources: Resource[] = [
   {
     title: 'Adres Bilgisi',
     description: 'Aktaş Mah. Taşhancılar Cd. No:31 B/22 Merkez/Bolu adresimize harita üzerinden navigasyon alın veya konum detaylarını görüntüleyin.',
-    href: 'https://maps.google.com/?cid=7477624985782710532',
+    href: 'https://www.google.com/maps/search/?api=1&query=Abant%20OSGB%2C%20Bolu&query_place_id=ChIJEUzpNas_nUARBPEpcU7cxWc',
     action: 'Haritada aç',
     icon: MapPin,
     address: 'Aktaş Mah. Taşhancılar Cd. No:31 B/22 Merkez/Bolu',
@@ -166,7 +166,7 @@ export default function GenelPage() {
                     <dt className="text-xs uppercase tracking-wide text-brand-text/60">Harita & GBP</dt>
                     <dd className="mt-1 font-semibold text-brand-navy">
                       <a
-                        href="https://maps.google.com/?cid=7477624985782710532"
+                        href="https://www.google.com/maps/search/?api=1&query=Abant%20OSGB%2C%20Bolu&query_place_id=ChIJEUzpNas_nUARBPEpcU7cxWc"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="hover:underline"
