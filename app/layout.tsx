@@ -1,5 +1,4 @@
 import type { Metadata } from 'next'
-import Script from 'next/script'
 import { Analytics } from '@vercel/analytics/next'
 import { SpeedInsights } from '@vercel/speed-insights/next'
 import FloatingWhatsApp from '@/components/FloatingWhatsApp'
@@ -12,7 +11,9 @@ const organizationJsonLd = {
   '@type': 'ProfessionalService',
   '@id': `${siteUrl}#organization`,
   name: 'Abant OSGB',
-  legalName: 'Abant Ortak Sağlık Güvenlik Birimi',
+  legalName: 'Abant Ortak Sağlık ve Güvenlik Birimi Limited Şirketi',
+  taxID: '0012772427',
+  vatID: '0012772427',
   url: siteUrl,
   description:
     'Abant OSGB, Bolu iş sağlığı ve güvenliği hizmetlerinde risk analizi, iş güvenliği uzmanlığı, İSG eğitimleri ve danışmanlık sunar.',
@@ -28,8 +29,19 @@ const organizationJsonLd = {
     postalCode: '14100',
     addressCountry: 'TR',
   },
+  geo: { '@type': 'GeoCoordinates', latitude: 40.7293945, longitude: 31.6101212 },
+  openingHoursSpecification: [
+    {
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+      opens: '09:00',
+      closes: '18:00',
+    },
+  ],
   sameAs: [
     'https://www.instagram.com/abantosgb',
+    'https://www.linkedin.com/company/abantosgb',
+    'https://yandex.com.tr/maps/org/abant_osgb/16330991671/',
     'https://www.google.com/maps/search/?api=1&query=Abant%20OSGB%2C%20Bolu&query_place_id=ChIJEUzpNas_nUARBPEpcU7cxWc',
   ],
   areaServed: [
@@ -116,10 +128,9 @@ export default function RootLayout({
   return (
     <html lang="tr" className="scroll-smooth">
       <head>
-        <Script
+        <script
           id="organization-schema"
           type="application/ld+json"
-          strategy="beforeInteractive"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
         />
         <script
